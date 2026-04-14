@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Para ti ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #ffe6f0;
+        }
+
+        /* PANTALLA INICIAL */
+        .inicio {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .boton {
+            background-color: #ff4d88;
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            font-size: 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        /* CARTA OCULTA */
+        .contenedor {
+            display: none;
+            height: 100vh;
+        }
+
+        /* IMÁGENES */
+        .imagenes {
+            width: 50%;
+            background-color: #ffccd5;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            animation: aparecerIzq 1.5s ease;
+        }
+
+        .imagenes img {
+            width: 70%;
+            border-radius: 15px;
+            margin: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        /* TEXTO */
+        .texto {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 40px;
+
+            animation: aparecerDer 1.5s ease;
+        }
+
+        h1 {
+            color: #ff4d88;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        /* ANIMACIONES */
+        @keyframes aparecerIzq {
+            from {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes aparecerDer {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- BOTÓN -->
+<div class="inicio">
+    <button class="boton" onclick="abrirCarta()">abre esto ❤️</button>
+</div>
+
+<!-- CARTA -->
+<div class="contenedor" id="carta">
+
+    <!-- IMÁGENES -->
+    <div class="imagenes">
+        <img src="dulce.jpeg">
+        <img src="dulce2.jpeg">
+        <img src="dulce3.jpeg">
+    </div>
+
+    <!-- TEXTO -->
+    <div class="texto">
+        <h1>para ti ❤️</h1>
+
+        <p>
+            no soy perfecto, creo que eso ya lo sabes, cometo errores, a veces no digo las cosas bien, a veces incluso te puedo fallar sin querer, pero si hay algo que si tengo claro es lo que siento por ti
+        </p>
+
+        <p>
+            se que no siempre es facil, que a veces hay problemas, silencios, cosas raras, momentos en los que no sabemos bien que hacer, pero aun asi yo sigo aqui, sigo eligiendote, porque para mi esto vale la pena, tu vales la pena
+        </p>
+
+        <p>
+            no quiero algo perfecto, quiero algo real, algo donde podamos equivocarnos, arreglar las cosas y seguir, porque al final no se trata de no tener problemas, si no de no soltarnos
+        </p>
+
+        <p>
+            te amo, incluso cuando las cosas no estan bien, incluso cuando no soy el mejor para demostrarlo, pero lo intento, y lo voy a seguir intentando
+        </p>
+
+        <p>
+            porque eres importante para mi, y porque pase lo que pase, yo te voy a seguir eligiendo
+        </p>
+
+        <p>
+            con amor,<br>
+            Raúl
+        </p>
+    </div>
+
+</div>
+
+<script>
+function abrirCarta() {
+    document.querySelector(".inicio").style.display = "none";
+    document.getElementById("carta").style.display = "flex";
+}
+</script>
+
+</body>
+</html>
